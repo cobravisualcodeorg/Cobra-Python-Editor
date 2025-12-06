@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobra Python Editor</title>
+    <style>
+        /* Fuentes y Reset */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(120deg, #e0f7fa, #f1f8e9);
+            color: #333;
+        }
+        header {
+            background: #222;
+            color: #fff;
+            padding: 25px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        header h1 {
+            font-size: 2.5em;
+            animation: fadeInDown 1s ease forwards;
+        }
+
+        /* Animación fadeInDown */
+        @keyframes fadeInDown {
+            0% { opacity: 0; transform: translateY(-50px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        .images-container {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin: 30px 0;
+            animation: fadeInUp 1s ease forwards;
+        }
+        .images-container img {
+            max-width: 45%;
+            border-radius: 15px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .images-container img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.4);
+        }
+
+        @keyframes fadeInUp {
+            0% { opacity: 0; transform: translateY(50px); }
+            100% { opacity: 1; transform: translateY(0); }
+        }
+
+        main {
+            max-width: 900px;
+            margin: 40px auto;
+            background: #fff;
+            padding: 35px;
+            border-radius: 15px;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+            animation: fadeIn 1s ease forwards;
+        }
+        @keyframes fadeIn {
+            0% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+        p {
+            font-size: 1.15em;
+            line-height: 1.7;
+            margin-bottom: 20px;
+        }
+        ul {
+            margin: 20px 0;
+            padding-left: 20px;
+        }
+        ul li {
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .download-button {
+            display: inline-block;
+            padding: 18px 30px;
+            margin: 30px auto 0 auto;
+            background: linear-gradient(135deg, #28a745, #1e7e34);
+            color: #fff;
+            text-decoration: none;
+            font-size: 1.2em;
+            font-weight: bold;
+            border-radius: 10px;
+            text-align: center;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .download-button:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+        }
+
+        footer {
+            text-align: center;
+            margin: 50px 0 20px 0;
+            color: #555;
+            font-size: 0.95em;
+        }
+
+        /* Responsive */
+        @media (max-width: 800px) {
+            .images-container {
+                flex-direction: column;
+                align-items: center;
+            }
+            .images-container img {
+                max-width: 80%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cobra Python Editor</h1>
+    </header>
+
+    <div class="images-container">
+        <img src="foto1.png" alt="Captura 1">
+        <img src="foto2.png" alt="Captura 2">
+    </div>
+
+    <main>
+        <p>🎉 <strong>Edita tus códigos, crea y aprende con nuestro editor Cobra Python Editor</strong>, enfocado 100% en Python.</p>
+        <ul>
+            <li>Descarga plantillas y no empieces tu proyecto desde cero.</li>
+            <li>Convierte tus scripts en ejecutables con <strong>FastExecutable</strong>.</li>
+            <li>⚡ Estamos en <strong>fase beta</strong>, ¡crece con nosotros y sé parte del desarrollo!</li>
+        </ul>
+        <a class="download-button" href="https://github.com/cobravisualcodeorg/Cobra-Python-Editor/releases/download/release/Cobra.Python.Editor_V0.1_.Beta._portable_winX64.exe" download>Descargar Editor</a>
+    </main>
+
+    <footer>
+        © 2025 Cobra Visual Code Org
+    </footer>
+</body>
+</html>
